@@ -18,7 +18,7 @@ sale hasta publicarla.
 5. `publish_site` (delicada) con la versión. Si la versión quita páginas que estaban publicadas, dilo antes: sus
    direcciones dejarán de existir; para reenviarlas a otra página, que lo haga desde el editor del panel. Da los enlaces
    de cada página publicada.
-6. Flota, preguntas frecuentes y guías no van por versiones: `update_site_content` las cambia en la web al momento.
+6. Flota, preguntas frecuentes y guías no van por versiones: `update_site_content` las cambia en la web al momento. Es delicada: enseña antes lo que vas a publicar y espera el sí.
    Pide confirmación antes.
 7. Textos legales: `get_legal_text` y `update_legal_text` (se publica al confirmar).
 8. Para volver a una copia guardada: `restore_site_from_backup` la deja como una versión nueva, que luego se publica.

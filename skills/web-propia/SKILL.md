@@ -1,13 +1,24 @@
 ---
 name: web-propia
-description: Editar y publicar la web propia de un organizador de ZonaTandas: portada, marca, menú, SEO, flota, preguntas frecuentes, guías y textos legales.
+description: Editar y publicar la web propia de un organizador de ZonaTandas por versiones: portada, páginas, marca, menú, aviso, flota, preguntas frecuentes, guías y textos legales.
 ---
 
 # Tu web propia
 
-1. `get_site` para ver el dominio y el borrador.
-2. Cambia el borrador con `update_site_draft` (portada, flota, FAQ o guías). No se publica.
-3. Enseña la vista previa (`get_site_preview_link`) en la página que se ha tocado.
-4. Antes de publicar: avisa de que guardarás una copia de la web actual y pregunta cómo llamarla. `export_site` y guárdala en su equipo con ese nombre.
-5. `publish_site` (delicada). Da los enlaces de cada página publicada.
-6. Textos legales: `get_legal_text` y `update_legal_text` (se publica al confirmar).
+La web tiene hasta 5 versiones: una publicada y las demás en borrador o programadas. Lo que se hace en una versión no
+sale hasta publicarla.
+
+1. `get_site` para ver el dominio y las versiones. Pregunta en cuál trabajar; si no hay ninguna en borrador y quiere
+   cambiar algo, `create_site_version` a partir de la publicada (con un nombre que diga para qué es, como «Navidad»).
+2. `get_site_version` y cambia lo que pida con `update_site_version` (manda el `rev` que leíste; si otra persona la
+   tocó, vuelve a leerla).
+3. Enseña la vista previa de esa versión (`get_site_preview_link`) en la página que se ha tocado.
+4. Antes de publicar: avisa de que guardarás una copia de la web actual y pregunta cómo llamarla. `export_site` y
+   guárdala en su equipo con ese nombre.
+5. `publish_site` (delicada) con la versión. Si la versión quita páginas que estaban publicadas, dilo antes: sus
+   direcciones dejarán de existir; para reenviarlas a otra página, que lo haga desde el editor del panel. Da los enlaces
+   de cada página publicada.
+6. Flota, preguntas frecuentes y guías no van por versiones: `update_site_content` las cambia en la web al momento. Es delicada: enseña antes lo que vas a publicar y espera el sí.
+   Pide confirmación antes.
+7. Textos legales: `get_legal_text` y `update_legal_text` (se publica al confirmar).
+8. Para volver a una copia guardada: `restore_site_from_backup` la deja como una versión nueva, que luego se publica.

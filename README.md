@@ -35,7 +35,7 @@ nueva.
 - `AGENTS.md`: las instrucciones para que la IA te conecte sola.
 - `configs/`: la configuración lista para cada cliente.
 - `skills/`: guías de trabajo por tarea en formato SKILL.md (pendientes, actividades, plantillas, calendario,
-  apuntados y correo, informe semanal, reseñas, web propia, equipo, cobros y facturas). Las mismas guías llegan desde
+  apuntados y correo, informe semanal, reseñas, web propia, equipo, cobros y facturas, cursos con matrícula). Las mismas guías llegan desde
   el conector como prompts, así que no hace falta instalarlas.
 - `.claude-plugin/` y `.mcp.json`: el plugin para Claude Code.
 

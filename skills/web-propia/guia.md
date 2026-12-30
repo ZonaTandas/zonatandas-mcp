@@ -94,7 +94,7 @@ Para cambiar algo de uno que ya existe basta su ruta: `announcements.<id>.title.
 - Las opciones de la ficha («con tu moto», «de alquiler») buscan su `match` también en el nombre del nivel.
 - Si la ficha sale sin fechas o sin precio, mira si la actividad está publicada, si la fecha ya ha pasado y si `match` está en su nombre o en su categoría. Una fecha recién publicada puede tardar unos 15 minutos en salir.
 - Un precio escrito a mano en la ficha (`ownPrice`) solo sale si su botón lleva fuera, por ejemplo a WhatsApp, y ninguna fecha tiene precio. Los precios escritos en otros textos no se actualizan solos: si cambia uno, revísalos.
-- Si la ficha es de un curso con matrícula (`source: "course"`), los precios salen de sus planes y `match` no cuenta: manda `courseUri`.
+- Si la ficha es de un curso con matrícula (`source: "course"`), manda `courseUri`: los precios salen de sus planes y el `match` de la ficha no cuenta. **El de cada opción sí:** elige el plan, así que tiene que estar en el nombre del plan o del curso. Si lo dejas vacío, la opción solo informa.
 - «Solo con el enlace» sirve para un curso que no se quiere enseñar a todos: `set_activity_access`.
 
 ## Cómo hablar con la persona

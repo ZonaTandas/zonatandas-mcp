@@ -10,8 +10,14 @@ sale hasta publicarla.
 
 1. `get_site` para ver el dominio y las versiones. Pregunta en cuál trabajar; si no hay ninguna en borrador y quiere
    cambiar algo, `create_site_version` a partir de la publicada (con un nombre que diga para qué es, como «Navidad»).
-2. `get_site_version` y cambia lo que pida con `update_site_version` (manda el `rev` que leíste; si otra persona la
-   tocó, vuelve a leerla).
+2. Cambia sólo lo que pida, sin reescribir la web entera:
+   - `get_site_version` con `outline: true`: el índice, con la ruta, el id, el tipo y el título de cada sección.
+   - `get_site_guide` con los tipos de esas secciones: qué campos tienen, sus opciones, sus máximos y el marcado de los
+     textos. Con `path`, `get_site_version` enseña lo que hay escrito en una sección.
+   - `edit_site_version` con las rutas que cambian, usando el id de la sección (`blocks.<id>.props.title.es`). Si dice que
+     esa sección ya no está, vuelve a pedir el índice. Si trae `warnings`, ese campo no existe: corrígelo.
+   - Las fotos y los vídeos se eligen de `list_site_images`; los nuevos se suben en el editor del panel.
+   - `update_site_version` (el documento entero, con el `rev` que leíste) sólo para rehacer la web.
 3. Enseña la vista previa de esa versión (`get_site_preview_link`) en la página que se ha tocado.
 4. Antes de publicar: avisa de que guardarás una copia de la web actual y pregunta cómo llamarla. `export_site` y
    guárdala en su equipo con ese nombre.

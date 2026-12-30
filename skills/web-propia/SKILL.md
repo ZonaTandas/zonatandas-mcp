@@ -14,8 +14,12 @@ sale hasta publicarla.
    - `get_site_version` con `outline: true`: el índice, con la ruta, el id, el tipo y el título de cada sección.
    - `get_site_guide` con los tipos de esas secciones: qué campos tienen, sus opciones, sus máximos y el marcado de los
      textos. Con `path`, `get_site_version` enseña lo que hay escrito en una sección.
-   - `edit_site_version` con las rutas que cambian, usando el id de la sección (`blocks.<id>.props.title.es`). Si dice que
-     esa sección ya no está, vuelve a pedir el índice. Si trae `warnings`, ese campo no existe: corrígelo.
+   - `edit_site_version` con las rutas que cambian, usando el id de la sección (`blocks.<id>.props.title.es`), y la `rev`
+     que leíste en `baseRev`. Si dice que esa sección ya no está, vuelve a pedir el índice; si dice que la web ha
+     cambiado, vuelve a leer ese trozo y repite el cambio sobre lo que haya. Si trae `warnings`, o ese campo no existe
+     (corrígelo) o se cambia en Ajustes de la web.
+   - El contacto, las redes, los idiomas, los módulos, el píxel y los precios del bono son de Ajustes de la web, en el
+     panel: aquí no se cambian.
    - Las fotos y los vídeos se eligen de `list_site_images`; los nuevos se suben en el editor del panel.
    - `update_site_version` (el documento entero, con el `rev` que leíste) sólo para rehacer la web.
 3. Enseña la vista previa de esa versión (`get_site_preview_link`) en la página que se ha tocado.

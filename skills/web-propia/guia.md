@@ -88,9 +88,9 @@ Para cambiar algo de uno que ya existe basta su ruta: `announcements.<id>.title.
 - **Otras pantallas:** códigos de descuento, cobros, Stripe, contrato y devoluciones.
 
 ## Cursos en la web
-- Un curso con fecha se crea como actividad (`create_activity`). Nace oculta y se publica aparte (`publish_activity`).
+- Un curso con fecha se crea como actividad (`create_activity`), siempre con su `shortDescription`: 255 caracteres como mucho. Nace oculta y se publica aparte (`publish_activity`).
 - La ficha del curso (sección `courseSheet`) toma de ahí las fechas, las plazas, el precio y el botón de reservar. Busca el texto de su campo `match` en el **nombre o la categoría** de cada actividad, sin mirar mayúsculas ni tildes. Vacío, las enseña todas.
-- **Lo más seguro es la categoría:** ponle a cada actividad la suya (`list_activity_categories` y `set_activity_category`) y escribe ese nombre en `match`. Así, cambiar el nombre de una actividad no la saca de su ficha. Las categorías se crean en el panel. Antes de ponerla, di qué cambia: la categoría también decide el color y si hay que haber hecho otra antes.
+- **Lo más seguro es la categoría:** ponle a cada actividad la suya (`list_activity_categories` y `set_activity_category`) y escribe ese nombre en `match`. Así, cambiar el nombre de una actividad no la saca de su ficha. Las categorías se crean en el panel. **Una actividad creada con plantilla nace sin categoría**, aunque la original la tuviera: ponla después de crearla y antes de publicarla. Antes de ponerla, di qué cambia: la categoría también decide el color y si hay que haber hecho otra antes.
 - Las opciones de la ficha («con tu moto», «de alquiler») buscan su `match` también en el nombre del nivel.
 - Si la ficha sale sin fechas o sin precio, mira si la actividad está publicada, si la fecha ya ha pasado y si `match` está en su nombre o en su categoría. Una fecha recién publicada puede tardar unos 15 minutos en salir.
 - Un precio escrito a mano en la ficha (`ownPrice`) solo sale si su botón lleva fuera, por ejemplo a WhatsApp, y ninguna fecha tiene precio. Los precios escritos en otros textos no se actualizan solos: si cambia uno, revísalos.

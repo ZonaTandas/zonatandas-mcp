@@ -5,6 +5,9 @@ description: Editar y publicar la web propia de un organizador de ZonaTandas por
 
 # Tu web propia
 
+**Antes de nada, lee la guía completa:** https://raw.githubusercontent.com/ZonaTandas/zonatandas-mcp/master/skills/web-propia/guia.md
+Explica qué se puede cambiar, qué espera a publicar y cómo se pone un aviso. Lo de abajo es el resumen del orden de trabajo.
+
 La web tiene hasta 5 versiones: una publicada y las demás en borrador o programadas. Lo que se hace en una versión no
 sale hasta publicarla.
 
